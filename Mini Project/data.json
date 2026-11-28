@@ -1,0 +1,128 @@
+{
+  "departments": [
+    {
+      "id": "CE",
+      "name": "Computer Science & Engineering",
+      "blurb": "Software, networks and AI labs.",
+      "tuition": 85000,
+      "exam": 3000,
+      "lab": 9000
+    },
+    {
+      "id": "ME",
+      "name": "Mechanical Engineering",
+      "blurb": "Workshops, CAD and thermal labs.",
+      "tuition": 70000,
+      "exam": 3000,
+      "lab": 8000
+    },
+    {
+      "id": "CV",
+      "name": "Civil Engineering",
+      "blurb": "Surveying and structures studio.",
+      "tuition": 65000,
+      "exam": 3000,
+      "lab": 6000
+    },
+    {
+      "id": "EC",
+      "name": "Electronics",
+      "blurb": "Circuits, embedded and VLSI.",
+      "tuition": 80000,
+      "exam": 3000,
+      "lab": 9000
+    },
+    {
+      "id": "MG",
+      "name": "Management",
+      "blurb": "Business, finance and analytics.",
+      "tuition": 60000,
+      "exam": 2500,
+      "lab": 3000
+    }
+  ],
+  "courses": [
+    {
+      "code": "CE101",
+      "title": "Web Technologies",
+      "dept": "CE",
+      "credits": 4,
+      "seats": 60
+    },
+    {
+      "code": "CE204",
+      "title": "Data Structures",
+      "dept": "CE",
+      "credits": 4,
+      "seats": 55
+    },
+    {
+      "code": "CE310",
+      "title": "Machine Learning",
+      "dept": "CE",
+      "credits": 3,
+      "seats": 40
+    },
+    {
+      "code": "ME120",
+      "title": "Engineering Mechanics",
+      "dept": "ME",
+      "credits": 4,
+      "seats": 50
+    },
+    {
+      "code": "CV140",
+      "title": "Surveying",
+      "dept": "CV",
+      "credits": 3,
+      "seats": 45
+    },
+    {
+      "code": "EC205",
+      "title": "Digital Electronics",
+      "dept": "EC",
+      "credits": 4,
+      "seats": 50
+    },
+    {
+      "code": "EC330",
+      "title": "Embedded Systems",
+      "dept": "EC",
+      "credits": 3,
+      "seats": 35
+    },
+    {
+      "code": "MG110",
+      "title": "Principles of Management",
+      "dept": "MG",
+      "credits": 3,
+      "seats": 70
+    }
+  ],
+  "notices": [
+    {
+      "title": "Spoural will be between 3 Jan 2027 to 13 Jan 2027 ",
+      "date": "27 Nov 2026"
+    },
+    {
+      "title": "16th Convocation will be on 2 Jan 2027",
+      "date": "25 Nov 2026"
+    },
+    {
+      "title": "Admissions for 2026–27 close on 30 December",
+      "date": "22 Nov 2026"
+    },
+    {
+      "title": "Semester End exams start on 30 November for First Year B.Tech",
+      "date": "20 Nov 2026"
+    },
+    {
+      "title": "Scholarship forms due at the accounts office by 5 December",
+      "date": "18 Nov 2026"
+    },
+    {
+      "title": "Library open until 9 pm during exam weeks",
+      "date": "15 Nov 2026"
+    }
+  ]
+}
