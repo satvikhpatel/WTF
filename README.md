@@ -1,9 +1,10 @@
 # 💻 WTF Lab Practicals
 
-All practicals of the **WTF Lab** course, collected in one repository.
+All practicals of the **WTF Lab (Web Technology Framework)** course, collected in one repository.
 
 ![Made by](https://img.shields.io/badge/Made%20by-satvikhpatel-orange)
-![Practicals](https://img.shields.io/badge/Practicals-5-white)
+![Practicals](https://img.shields.io/badge/Practicals-6-blue)
+![Project](https://img.shields.io/badge/Project-CHARUSAT_Portal-white)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ---
@@ -16,11 +17,13 @@ This repository contains the practical work I completed for the **[Web Technolog
 
 ```
 WTF/
+├── Mini Project/
 ├── Practical 1/
 ├── Practical 2/
 ├── Practical 3/
 ├── Practical 4/
 ├── Practical 5/
+├── Practical 6/
 └── README.md
 ```
 
@@ -33,10 +36,12 @@ WTF/
 | 3 | Secure Bank Ltd. | [Practical 3](./Practical%203) |
 | 4 | ShopeEase - Online Store | [Practical 4](./Practical%204) |
 | 5 | CityCare Hospital - Patient Registration | [Practical 5](./Practical%205) |
+| 6 | WanderGo Travels - Online Travel Portal | [Practical 6](./Practical%206) |
+| 7 | CHARUSAT University - Student Portal | [Mini Project](./Mini%20Project) |
 
 ## 🛠️ Technologies Used
 
-- HTML, CSS, JavaScript
+- HTML, CSS, JavaScript, json
 - Node.js / Python / PHP (Upcoming)
 - VS Code, Git, GitHub
 
